@@ -1,0 +1,15 @@
+# Build artifacts
+build/bin/
+frontend/dist/
+frontend/node_modules/
+
+# Local data / databases
+*.db
+*.db-shm
+*.db-wal
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
